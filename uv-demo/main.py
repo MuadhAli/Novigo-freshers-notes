@@ -60,7 +60,7 @@ def verify_key(x_api_key: str = Header(...)):
 @app.get("/health")
 async def health():
     # Quick check — open this in the browser to confirm server is up
-    return {"status": "running", "version": "1.0.0"}
+    return {"status": "running", "version": "2.0.0"}
 
 
 @app.post("/add")
